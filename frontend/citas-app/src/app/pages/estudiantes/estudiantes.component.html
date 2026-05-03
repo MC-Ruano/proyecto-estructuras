@@ -1,0 +1,19 @@
+<h2>Crear Estudiante</h2>
+
+<input placeholder="Carnet" [(ngModel)]="nuevo.carnet">
+<input placeholder="Nombre" [(ngModel)]="nuevo.nombre">
+<input placeholder="Carrera" [(ngModel)]="nuevo.carrera">
+<input type="number" [(ngModel)]="nuevo.edad">
+
+<button (click)="crear()">Agregar</button>
+
+<hr>
+
+<h2>Lista de Estudiantes</h2>
+
+<div *ngFor="let e of estudiantes">
+<p>
+    {{e.nombre}} - {{e.carnet}}
+    <button (click)="eliminar(e.carnet)">Eliminar</button>
+</p>
+</div>
