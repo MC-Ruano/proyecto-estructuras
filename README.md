@@ -40,3 +40,6 @@ GET /estudiantes/historial/:carnet
 
 * Lista enlazada simple
 * Lista doblemente enlazada
+
+## Video demostrativo
+https://youtu.be/bUpI95didzI
